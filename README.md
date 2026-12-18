@@ -4,7 +4,7 @@ A Breakout-style arcade game developed entirely in MIPS assembly language. The p
 
 ## Gameplay Demo
 
-[Watch Gameplay Video](https://github.com/domenicmaritato/mipsballgame/issues/1)
+https://github.com/user-attachments/assets/d21b8807-9207-46cc-9f46-f6ebba76fc6f
 
 ## Features
 
