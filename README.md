@@ -25,7 +25,7 @@ A Breakout-style arcade game developed entirely in MIPS assembly language. The p
 ## How to Run
 
 1. Clone this repository.
-2. Open the modified MARS simulator.
+2. Download modified mars here: https://cs0447.gitlab.io/fa2026/resources/
 3. Open `dmm279_proj1.asm`.
 4. Assemble the program.
 5. Open the Keypad and LED Display Simulator under Tools.
